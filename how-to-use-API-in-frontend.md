@@ -1,60 +1,22 @@
-API POST routes require data in JSON-object. POST routes are used for authentication and when data is added or updated in server.
+API can be accessed by service files in ./lib/features/api. There are following service files:
+* auth
+* user
+* training session
+* training plan
+* exercise
 
-example:
+Cookie storage handles saving and loading cookies. It is used by API client which handles the API-calls. API client is used by service files. Service files contain functions for posting and fetching data from API, that can be used in rest of the frontend.
+
+Identifying user is done with cookies so when doing request such as get own profile info or save training session there is no need to specify user in any way. When fetching data like specific training session there is need to specify the session ID.
+
+Functions in service files handle URL and request method automatically, so only request data is needed as function input.
+
+Example:
+
 ```
-final response = await http.post(
-  Uri.parse('$baseUrl/login'),
-  headers: {'Content-Type': 'application/json'},
-  body: jsonEncode({'username': username, 'password': password}),
-);
+    bool loginSuccess = await login({
+      'username': data.name,
+      'password': data.password,
+    });
 ```
 
-API GET routes require information in URL, and return data in JSON. GET routes are used for fetching data from server when secure data isn't sent to server (password for example)
-
-example:
-```
-final response = await http.get(
-  Uri.parse('$baseUrl/users?username=$username'),
-);
-```
-
-cookies are stored and loaded by cookie_storage.dart
-
-it can be used to load the cookies to variable, which is then included in API-call
-
-example:
-```
-final cookies = await secureStorage.readAll();
-final cookieHeader = cookies.entries.map((e) => '${e.key}=${e.value}').join('; ');
-
-final response = await http.get(
-  Uri.parse('$baseUrl/users?username=$username'),
-  headers: {
-    'Cookie': cookieHeader,
-  },
-);
-return response;
-```
-***
-
-current authentication related API-routes, they all use POST:
-
-
-* login:
-  * http://localhost:3000/auth/login
-  * requires username and password, gives session-ID as cookie
-* register:
-  * http://localhost:3000/auth/register
-  * requires email, username and password
-* logout:
-  * http://localhost:3000/auth/logout
-  * requires session-ID
-* forgot-password-request:
-  * http://localhost:3000/auth/password-reset-request
-  * requires email
-* insert-password-reset-code:
-  * http://localhost:3000/auth/verify-reset-code
-  * requires password-reset-code
-* new password:
-  * http://localhost:3000/auth/password-reset
-  * requires password-reset-code and new password
