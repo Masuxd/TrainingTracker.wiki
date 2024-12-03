@@ -1,3 +1,5 @@
+# Project Information
+
 Training Tracker
 
 Is Flutter based mobile application where you can track your gym workouts without writing them into a notebook. You can also plan a workout for a day of your choosing.
@@ -6,3 +8,16 @@ Members of this project are Rasmus Männik, Moona Kytömies, Sini Mäkelä and M
 
 We started by choosing the project and language (landed on Flutter). Then continued by creating the backend architecture and UI with Figma. Basically Matias and Rasmus focused on doing the backend Matias focused more about the testing. Sini and Moona focused on the frontend. 
 
+
+# WoW (Ways of Working)
+
+We met once a week on Teams and briefly went through what everyone has been doing.
+
+We shared new tasks for everyone almost every week. Once they were done we shared new tasks.
+
+We all had our own branches on GitHub where we pushed the working code. Everyone was responsible of their own task but if you needed help you could ask that on WatsApp or Teams.
+
+
+# DoD (Definition of Done)
+
+# Links to other pages
