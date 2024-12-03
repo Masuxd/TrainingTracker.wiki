@@ -1,0 +1,1 @@
+We met once a week on Teams and briefly went through what everyone has been doing. 
