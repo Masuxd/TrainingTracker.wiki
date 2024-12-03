@@ -4,5 +4,5 @@ Is Flutter based mobile application where you can track your gym workouts withou
 
 Members of this project are Rasmus Männik, Moona Kytömies, Sini Mäkelä and Matias Tuovinen.
 
-We started by choosing the project and language (landed on Flutter). Then continued by creating the backend architecture and UI with Figma. Basically Matias and Rasmus focused on doing the backend Matias focused more about the testing. Sini and Moona focused more on the frontend. 
+We started by choosing the project and language (landed on Flutter). Then continued by creating the backend architecture and UI with Figma. Basically Matias and Rasmus focused on doing the backend Matias focused more about the testing. Sini and Moona focused on the frontend. 
 
