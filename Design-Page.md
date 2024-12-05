@@ -1,4 +1,5 @@
 # Architecture
+[FigJam](https://www.figma.com/board/jqs8d99eUDoSWdJWyKyf97/trainingTracker-flowChart?node-id=0-1&t=cJjhzhIW6P1TobZi-1)
 
 # Database
 [MongoDB](https://mongomodeler.com/editor.html)
