@@ -15,7 +15,7 @@ We met once a week on Teams and briefly went through what everyone has been doin
 
 We shared new tasks for everyone almost every week. Once they were done we shared new tasks.
 
-We all had our own branches on GitHub where we pushed the working code. Everyone was responsible of their own task but if you needed help you could ask that on WatsApp or Teams.
+We all had our own branches on GitHub where we pushed the working code. Everyone was responsible of their own task but if you needed help you could ask that on Whatsapp or Teams.
 
 
 # DoD (Definition of Done)
@@ -24,3 +24,10 @@ We all had our own branches on GitHub where we pushed the working code. Everyone
 > * Code is checked
 > * Code is cleaned
 * Documentation is done
+
+* API is done
+> * debug messages are cleaned
+> * saving and fetching workouts work
+> * register, login and logout works
+> * password are encrypted and user info is securely handled
+> * launch on hosting service
