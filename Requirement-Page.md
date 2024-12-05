@@ -18,6 +18,8 @@ To keep track of your workout data.
 > Version: 0.13.0 or later
 
 ### Backend
+*docker
+> Version: 19.03.0 or later
 
 ### Database
 
