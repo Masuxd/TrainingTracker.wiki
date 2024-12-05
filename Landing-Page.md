@@ -24,6 +24,3 @@ We all had our own branches on GitHub where we pushed the working code. Everyone
 > * Code is checked
 > * Code is cleaned
 * Documentation is done
-
-
-# Links to other pages
