@@ -19,5 +19,11 @@ We all had our own branches on GitHub where we pushed the working code. Everyone
 
 
 # DoD (Definition of Done)
+* Code is done
+> * Refactoring of code
+> * Code is checked
+> * Code is cleaned
+* Documentation is done
+
 
 # Links to other pages
